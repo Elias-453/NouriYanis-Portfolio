@@ -6,6 +6,7 @@ import {
   ShieldCheck 
 } from "lucide-react";
 import Title from "./Title";
+import photo from "../assets/chatgithub.jpeg";
 
 
 const About: React.FC = () => {
@@ -43,7 +44,7 @@ const About: React.FC = () => {
       <div className="flex flex-col md:flex-row items-center justify-center gap-12 mt-10">
         <div className="hidden md:block shrink-0">
           <img 
-            src="https://tse3.mm.bing.net/th/id/OIP.iDFnf0rKod9GMbotdJInwAHaHY?rs=1&pid=ImgDetMain&o=7&rm=3" 
+            src={photo}
             alt="Yanis Nouri" 
             className="w-80 h-96 object-cover rounded-2xl border-2 border-[#50fa7b]/20 shadow-2xl" 
           />

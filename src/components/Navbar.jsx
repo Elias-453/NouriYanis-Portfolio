@@ -10,8 +10,8 @@ const Navbar = () => {
       </a>
       
       <ul className="hidden md:flex space-x-6">
-        <li><a href="#Home" className="btn btn-md btn-ghost text-lg">Accueil</a></li>
-        <li><a href="#About" className="btn btn-md btn-ghost text-lg">À propos</a></li>
+        <li><a href="#Home" className="btn btn-md btn-ghost text-lg">Introduction</a></li>
+        <li><a href="#About" className="btn btn-md btn-ghost text-lg">À propos de moi </a></li>
         <li><a href="#Experience" className="btn btn-md btn-ghost text-lg">Mes expériences</a></li>
         <li><a href="#Projects" className="btn btn-md btn-ghost text-lg">Mes projets</a></li>
       </ul>

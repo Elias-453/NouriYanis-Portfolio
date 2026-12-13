@@ -1,4 +1,5 @@
 import { Mail } from "lucide-react";
+import photo from "../assets/chatgithub.jpeg";
 
 const Home = () => {
   return (
@@ -12,9 +13,9 @@ const Home = () => {
 
       
         <p className="my-6 text-lg md:text-xl text-center md:text-left leading-relaxed text-gray-200">
-          Je suis étudiant chez <span className="font-bold text-white">IONIS SUPINFO</span> dans le domaine informatique. <br /><br />
-          Mon expérience en informatique résulte d'un stage chez <span className="text-accent font-bold">ODIT GOUVERNANCE</span> dans le domaine de la cybersécurité ainsi que de développeur. <br /><br />
-          Veuillez me contacter si vous êtes à la recherche d'un <span className="italic text-white">alternant en informatique</span>.
+          Je suis étudiant chez <span className="font-bold text-white">IONIS SUPINFO</span> dans le domaine informatique et alternant développeur full stack <span className="font-bold text-white">C# / .NET</span> à la <span className="text-accent font-bold">Mutuelle Saint-Christophe</span>, liée à AXA France. <br /><br />
+          J'ai également effectué un stage chez <span className="text-accent font-bold">ODIT GOUVERNANCE</span> dans les domaines de la cybersécurité et du développement. <br /><br />
+          N'hésitez pas à me contacter pour échanger sur mes <span className="italic text-white">projets et mon parcours</span>.
         </p>
 
         <a href="mailto:nouriyanispro77@gmail.com" className="btn btn-accent btn-md w-fit mx-auto md:mx-0 font-bold shadow-lg">
@@ -25,7 +26,7 @@ const Home = () => {
 
       <div className="md:ml-20">
         <img 
-          src="https://tse3.mm.bing.net/th/id/OIP.iDFnf0rKod9GMbotdJInwAHaHY?rs=1&pid=ImgDetMain&o=7&rm=3" 
+          src={photo} 
           alt="image_profil" 
           className="w-64 h-64 md:w-80 md:h-80 object-cover border-8 border-accent shadow-2xl" 
           style={{

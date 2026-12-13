@@ -75,6 +75,14 @@ export const projects = [
     technos: ["React", "Tailwind", "Lucide"],
     github: "https://github.com/Elias-453/NouriYanis-Portfolio",
   },
+  {
+  id: 8,
+  title: "SupCount (base de données)",
+  description: "Refonte complète de la base de données d'une application de partage de dépenses : modélisation Merise (MCD/MLD/MPD), scripts de création et d'insertion, vues, procédures, triggers, événements planifiés, rôles et index.",
+  image: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400",
+  technos: ["MySQL", "SQL", "Merise"],
+  github: "https://github.com/Elias-453/SQL_Supcount",
+},
 ];
 
 const Project: React.FC = () => {
